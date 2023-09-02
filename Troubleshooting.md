@@ -9,7 +9,7 @@ Should be solved by using the new cmd/gencapi. Otherwise try building the capi a
 ## [...]/x86_64-w64-mingw32/bin/ld.exe: cannot find -ldl: No such file or directory \ collect2.exe: error: ld returned 1 exit status
 You are missing the libdl.a library. This library is required to build the module on windows.<br>
 If you are using mingw-w64 you can install the package `mingw-w64-dlfcn` which contains the libdl.a library.<br />
-Take a look at the [Installing Requirements](/TROUBLESHOOTING.md#installing-requirements) section for instructions on how to install mingw-w64.
+Take a look at the [[Requirements Guide|Requirements]] for instructions on how to install mingw-w64.
 ## -buildmode=c-shared requires exactly one main package
 You are probably running the `go build` command in the wrong directory. <br />
 Make sure you are in the root directory of your resource (where your go.mod is located).
