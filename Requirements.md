@@ -16,10 +16,11 @@ We are using MSVC in order to build the go-module runtime library, but we need m
 
 # Install Guides
 ## Windows: mingw-w64 using msys2
-Follow these instructions **until step 5** to install mingw-w64 using msys2: https://www.msys2.org/<br />
-Inside the MSYS2 terminal run<br />
-``pacman -S --needed base-devel mingw-w64-x86_64-toolchain``<br />
-and <br />
-``pacman -S mingw-w64-x86_64-dlfcn``<br />
-Lastly close the MSYS2 terminal and add the mingw-w64 bin directory to your PATH environment variable.<br />
+1. At first follow these instructions **until step 5** to install mingw-w64 using msys2: https://www.msys2.org/<br />
+2. Inside the MSYS2 terminal run<br />
+```sh
+pacman -S --needed base-devel mingw-w64-x86_64-toolchain
+pacman -S mingw-w64-x86_64-dlfcn
+```
+3. Lastly close the MSYS2 terminal and add the mingw-w64 bin directory to your PATH environment variable.<br />
 You are ready to build your go project as usual.
