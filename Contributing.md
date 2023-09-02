@@ -22,7 +22,7 @@ There are prerequisites for building the module. You can find them [[here|Requir
 
 # Build from source
 
-Make sure you have installed all **[requirements](#requirements)**.
+Make sure you have installed all **[[here|Requirements]]**.
 
 At first clone this repository:
 
