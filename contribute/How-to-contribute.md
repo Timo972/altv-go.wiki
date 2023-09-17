@@ -6,7 +6,7 @@
 
 Contributing is easy. Just follow the steps below and you are good to go.  
 You dont nessesarily need to know c++ to contribute to the module. You can also contribute to the go-api or the c-api (which is mostly copying).  
-Get started by understanding the [architecture](#architecture) of the module.  
+Get started by understanding the [[architecture|Architecture]] of the module.  
 
 ## Adding SDK Methods
 
