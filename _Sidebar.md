@@ -22,6 +22,7 @@
 
 ### 🔧 Contribute
 
+* [[How to contribute|How to contribute]]
 * [[Architecture|Architecture]]
 * [[Building|Building]]
 * [[Cross compilation|Cross compilation]]
