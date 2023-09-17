@@ -1,5 +1,3 @@
-# Installation
-
 > Learn how to set up your alt:V server to run a resource written in Golang.
 
 ---

@@ -1,4 +1,3 @@
-# Create a project
 > Learn how to get started writing alt:V resources in Golang.
 
 ---

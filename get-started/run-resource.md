@@ -1,5 +1,3 @@
-# Run a resource
-
 > Learn how to set up and run a alt:V Go resource
 
 ---
