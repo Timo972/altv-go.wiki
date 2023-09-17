@@ -1,5 +1,5 @@
-> Learn how to use entity factories. Use your own entity structs with custom properties.
-> ⛔️ This page may not be up to date.
+> Learn how to use entity factories. Use your own entity structs with custom properties.  
+> ⛔️ This page may not be up to date.  
 
 ---
 

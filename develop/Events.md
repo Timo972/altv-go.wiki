@@ -3,8 +3,8 @@
 ---
 
 There are two types of event listeners: ``event.On`` & ``event.Once``.  
-Events registered using ``event.Once`` will trigger only once and then automatically unregister themselves.
-When using ``event.On``, the event will be triggered infinitely.
+Events registered using ``event.Once`` will trigger only once and then automatically unregister themselves.  
+When using ``event.On``, the event will be triggered infinitely.  
 
 ## alt:V Events
 
