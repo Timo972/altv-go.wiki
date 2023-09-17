@@ -2,6 +2,8 @@
 
 * [[Home|Home]]
 * [[Quick Start|Quick Start]]
+* [[Troubleshooting|Troubleshooting]]
+* [[Requirements|Requirements]]
 
 ### 👋 Get started
 

@@ -4,7 +4,7 @@
 
 ## Create a resource
 
-At first we will create a resource folder for our `gofreeroom` library from the [Create a project] guide.
+At first we will create a resource folder for our `gofreeroom` library from the [[Create project|Create project]] guide.
 
 ```sh
 mkdir resources/gofreeroom

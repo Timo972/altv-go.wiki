@@ -1,8 +1,8 @@
-## alt:V Go Documentation
+Welcome to the **altv-go** Documentation!
 
-## Current State
+## State of the module
 
-## Quick Start
+## Quick Start (Advanced)
 
 ## Get Started
 1. [Installation]
@@ -23,14 +23,3 @@
 [Snippets]: /develop/snippets.md
 [Github releases]: https://github.com/timo972/altv-go/releases
 [VS Code]: #
-
-<style>
-h1,h2,h3,h4 { border-bottom: 0; }
-h1 {
-    margin-bottom: 0;
-}
-h2 {
-    margin-top: 2.5rem;
-    margin-bottom: 0.75rem;
-}
-</style>
