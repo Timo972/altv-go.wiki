@@ -14,10 +14,15 @@
 ### ⌨️ Develop
 
 - [[Project structure|Project structure]]
-- [[Events|Events]]
+- [[alt:V events|Events]]
+- [[Script events|Script events]]
+- [[Player communication|Player com]]
 - [[Factories|Factories]]
 - [[Serialization|Serialization]]
-- [[Snippets|Snippets]]
+
+### 📋 Snippets
+
+- [[Create vehicle|Create vehicle]]
 
 ### 🔧 Contribute
 
